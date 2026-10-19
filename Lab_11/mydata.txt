@@ -1,0 +1,10 @@
+hello world
+python is great
+machine learning is powerful
+conditional random fields are useful
+sequence labeling with crf
+nlp tasks often use crf models
+this is a simple dataset
+crfsuite helps build sequence classifiers
+text classification can be improved with features
+structured prediction is important in ai
