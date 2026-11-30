@@ -2,3 +2,5 @@
 /.idea/
 __pycache__/
 Lab_13/motion_frames/
+/.venv313/
+Lab_16/saved_cnn_model.keras
